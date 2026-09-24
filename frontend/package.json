@@ -1,0 +1,12 @@
+{
+  "name": "tremshop-frontend",
+  "version": "1.4.0",
+  "private": true,
+  "scripts": {
+    "build": "webpack --mode production"
+  },
+  "dependencies": {
+    "jquery": "3.4.1",
+    "minimist": "1.2.5"
+  }
+}
